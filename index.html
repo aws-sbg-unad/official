@@ -1,0 +1,74 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Student Builder Group at UNAD</title>
+<meta name="description" content="Comunidad estudiantil de la UNAD. Nuestro sitio web viene en camino.">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+<canvas id="pixels" aria-hidden="true"></canvas>
+<div class="deco" aria-hidden="true">
+  <img src="./assets/img/icon-0.png" alt=""><img src="./assets/img/icon-3.png" alt=""><img src="./assets/img/icon-4.png" alt=""><img src="./assets/img/icon-7.png" alt="">
+  <img src="./assets/img/icon-1.png" alt=""><img src="./assets/img/icon-5.png" alt=""><img src="./assets/img/icon-8.png" alt=""><img src="./assets/img/icon-9.png" alt="">
+</div>
+<header>
+  <div class="brand">
+    <img class="aws" src="./assets/img/aws-logo.png" alt="AWS">
+    <svg class="mark" viewBox="0 0 5 5" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="1" height="1" fill="#a6360d"/><rect x="1" y="0" width="1" height="1" fill="#6ee750"/><rect x="2" y="0" width="1" height="1" fill="#013357"/><rect x="3" y="0" width="1" height="1" fill="#b052ff"/><rect x="4" y="0" width="1" height="1" fill="#8f0a3e"/><rect x="0" y="1" width="1" height="1" fill="#ff6200"/><rect x="1" y="1" width="1" height="1" fill="#3b4400"/><rect x="2" y="1" width="1" height="1" fill="#0578ff"/><rect x="3" y="1" width="1" height="1" fill="#580e98"/><rect x="4" y="1" width="1" height="1" fill="#ff4d8b"/><rect x="0" y="2" width="1" height="1" fill="#a6360d"/><rect x="1" y="2" width="1" height="1" fill="#6ee750"/><rect x="2" y="2" width="1" height="1" fill="#013357"/><rect x="3" y="2" width="1" height="1" fill="#b052ff"/><rect x="4" y="2" width="1" height="1" fill="#8f0a3e"/><rect x="0" y="3" width="1" height="1" fill="#ff6200"/><rect x="1" y="3" width="1" height="1" fill="#3b4400"/><rect x="2" y="3" width="1" height="1" fill="#0578ff"/><rect x="3" y="3" width="1" height="1" fill="#580e98"/><rect x="4" y="3" width="1" height="1" fill="#ff4d8b"/><rect x="0" y="4" width="1" height="1" fill="#a6360d"/><rect x="1" y="4" width="1" height="1" fill="#6ee750"/><rect x="2" y="4" width="1" height="1" fill="#013357"/><rect x="3" y="4" width="1" height="1" fill="#b052ff"/><rect x="4" y="4" width="1" height="1" fill="#8f0a3e"/></svg>
+    <span>AWS Student Builder Group at UNAD</span>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="heart">
+      <img src="./assets/img/heart.png" alt="">
+      <pre id="heart" role="img" aria-label="Corazón dibujado con caracteres ASCII">      ..          .
+   :######:.  .:#####:.
+ .##########::#######:::.
+.#################:::::::
+.###############:::::::::.
+ #############:::::::::::
+ .#########:::::::::::::.
+  .######::::::::::::::
+    :##::::::::::::::.
+     .::::::::::::::
+       .:::::::::.
+          .::::.</pre>
+    </div>
+    <h1>Nuestro sitio web viene en camino.</h1>
+    <p class="soon" lang="en">// COMING SOON<span class="cursor" aria-hidden="true">_</span></p>
+    <p class="lead">Estamos construyendo la comunidad de estudiantes que aprende, construye y pertenece. La nube es un lienzo para todos — no solo para programadores.</p>
+    <div class="load">
+      <p>cargando comunidad<span class="dots" aria-hidden="true">...</span> <b id="pct">99%</b></p>
+      <div class="bar" role="progressbar" aria-label="Cargando comunidad" aria-valuemin="0" aria-valuemax="100" aria-valuenow="99"><i id="fill"></i></div>
+    </div>
+    <a class="cta" href="#redes">&gt; seguir a la comunidad_</a>
+  </section>
+  <nav id="redes" aria-label="Redes sociales">
+    <a style="--c:#FF4D8B" href="https://www.meetup.com/aws-sbg-at-national-open-and-distance-univ-soacha-campus/" target="_blank" rel="noopener noreferrer" aria-label="Meetup de la comunidad (abre en otra pestaña)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><circle cx="12" cy="17" r="3.5"/><path d="M8 8l4 9 5-8z"/></svg>
+      <strong>Meetup</strong><small>AWS SBG at UNAD</small></a>
+    <a style="--c:#0777FF" href="https://www.linkedin.com/company/aws-student-builder-group-at-unad/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de la comunidad (abre en otra pestaña)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10v7M7.5 7v.1M12 17v-7M12 13c0-4 5-4 5 0v4"/></svg>
+      <strong>LinkedIn</strong><small>aws-student-builder-group-at-unad</small></a>
+    <a style="--c:#B052FF" href="https://www.facebook.com/share/1HKCizzw7F/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de la comunidad (abre en otra pestaña)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M13 21v-9c0-2 1-3 3-3M10 13h5"/></svg>
+      <strong>Facebook</strong><small>AWS SBG at UNAD</small></a>
+    <a style="--c:#FF6200" href="https://www.instagram.com/aws.sbg.unad/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @aws.sbg.unad (abre en otra pestaña)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.1"/></svg>
+      <strong>Instagram</strong><small>@aws.sbg.unad</small></a>
+  </nav>
+</main>
+<footer>
+  <p>Comunidad estudiantil autogestionada. No es un grupo oficial de empleados de Amazon Web Services.</p>
+  <p>© 2026 AWS Student Builder Group at UNAD</p>
+</footer>
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
